@@ -1,7 +1,7 @@
 
-#F5
+F5
 
-##Links úteis:
+Links úteis:
 
 
 
@@ -10,11 +10,11 @@
 
 
 
-##VM 10.61.53.30
+VM 10.61.53.30
 
 HYPER V
 
-**IP:**  10.61.53.169
+IP:  10.61.53.169
 
 Via ssh/terminal
 **user:** root
