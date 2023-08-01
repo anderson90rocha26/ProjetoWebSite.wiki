@@ -38,7 +38,7 @@ curl -O <caminho do rpm>
 rpm -i v <path_rpm>
 
 
-##Editar o Script##
+Editar o Script
 
  /etc/bigstart/scripts/pkcs11d
 Adicionar as linhas abaixo na parte final do arquivo logo antes da linha # start the daemon de 
